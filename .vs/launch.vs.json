@@ -1,0 +1,18 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "default",
+      "project": "windows\\CMakeLists.txt",
+      "projectTarget": "finalsproject.exe (Install)",
+      "name": "finalsproject.exe (Install)"
+    },
+    {
+      "type": "default",
+      "project": "windows\\CMakeLists.txt",
+      "projectTarget": "finalsproject.exe (runner\\finalsproject.exe)",
+      "name": "finalsproject.exe (runner\\finalsproject.exe)"
+    }
+  ]
+}
